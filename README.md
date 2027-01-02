@@ -6,7 +6,7 @@ Hold the **left** or **right mouse button** to automatically click.
 
 ## Downloads
 
-- Download the EXEs from [**Tags**](https://github.com/L-Kaif/AutoClicker-For-MCBE/tags).
+- Download the EXEs from [**Tags**](https://github.com/L-Kaif/AutoClicker-For-MCBE/releases/tag/AutoClicker).
 - *you could also js run the python files*
 
 ---
